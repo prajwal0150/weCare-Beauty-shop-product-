@@ -1,0 +1,16 @@
+****************** Wellcome WeCare Beauty Shop **********************
+
+Customer Name:ADMIN (Restock)                    Date: 12-05-2025 13:26:36  
+
+=====================================================================
+| Product              | Brand           | Qty+Free   | Price      |
+=====================================================================
+| serum                | hkd             | 30         | 9600.00    | 
+---------------------------------------------------------------------
+                               Total Amount Payable: Rs.9600.00
+                               Your vat amount: Rs.1248.00
+---------------------------------------------------------------------
+
+         Thank you for shopping with us!
+
+NOTE: If you buy every 3 product then you got 1 free

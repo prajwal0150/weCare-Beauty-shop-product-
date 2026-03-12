@@ -1,0 +1,16 @@
+****************** Wellcome WeCare Beauty Shop **********************
+
+Customer Name:ADMIN (Restock)                    Date: 12-05-2025 13:18:11  
+
+=====================================================================
+| Product              | Brand           | Qty+Free   | Price      |
+=====================================================================
+| Alovera              | hj              | 50         | 16000.00   | 
+---------------------------------------------------------------------
+                               Total Amount Payable: Rs.16000.00
+                               Your vat amount: Rs.2080.00
+---------------------------------------------------------------------
+
+         Thank you for shopping with us!
+
+NOTE: If you buy every 3 product then you got 1 free

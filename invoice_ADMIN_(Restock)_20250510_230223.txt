@@ -1,0 +1,16 @@
+****************** Wellcome WeCare Beauty Shop **********************
+
+Customer Name:ADMIN (Restock)                    Date: 10-05-2025 23:02:23  
+
+=====================================================================
+| Product              | Brand           | Qty+Free   | Price      |
+=====================================================================
+| lieboy               | himalaya        | 50         | 11500.00   | 
+---------------------------------------------------------------------
+                               Total Amount Payable: Rs.11500.00
+                               Your vat amount: Rs.1495.00
+---------------------------------------------------------------------
+
+         Thank you for shopping with us!
+
+NOTE: If you buy every 3 product then you got 1 free

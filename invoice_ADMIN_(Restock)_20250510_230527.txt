@@ -1,0 +1,17 @@
+****************** Wellcome WeCare Beauty Shop **********************
+
+Customer Name:ADMIN (Restock)                    Date: 10-05-2025 23:05:27  
+
+=====================================================================
+| Product              | Brand           | Qty+Free   | Price      |
+=====================================================================
+| lieboy               | haja            | 50         | 11500.00   | 
+| veslin               | hhj             | 30         | 9300.00    | 
+---------------------------------------------------------------------
+                               Total Amount Payable: Rs.20800.00
+                               Your vat amount: Rs.2704.00
+---------------------------------------------------------------------
+
+         Thank you for shopping with us!
+
+NOTE: If you buy every 3 product then you got 1 free

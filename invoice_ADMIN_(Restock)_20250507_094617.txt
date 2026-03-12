@@ -1,0 +1,16 @@
+****************** Wellcome WeCare Beauty Shop **********************
+
+Customer Name:ADMIN (Restock)                    Date: 07-05-2025 09:46:17  
+
+=====================================================================
+| Product              | Brand           | Qty+Free   | Price      |
+=====================================================================
+| Sunscreen            | Aqualogica      | 50         | 35000.00   | 
+---------------------------------------------------------------------
+                               Total Amount Payable: Rs.35000.00
+                               Your vat amount: Rs.4550.00
+---------------------------------------------------------------------
+
+         Thank you for shopping with us!
+
+NOTE: If you buy every 3 product then you got 1 free

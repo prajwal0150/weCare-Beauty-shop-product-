@@ -1,0 +1,16 @@
+****************** Wellcome WeCare Beauty Shop **********************
+
+Customer Name:prajwal                    Date: 08-05-2025 16:13:14  
+
+=====================================================================
+| Product              | Brand           | Qty+Free   | Price      |
+=====================================================================
+| Vitamin C Serum      | Garnier         | 26         | 40000.00   | 
+---------------------------------------------------------------------
+                               Total Amount Payable: Rs.40000.00
+                               Your vat amount: Rs.5200.00
+---------------------------------------------------------------------
+
+         Thank you for shopping with us!
+
+NOTE: If you buy every 3 product then you got 1 free

@@ -1,0 +1,8 @@
+Vitamin C Serum, Garnier, 174, 1000.0, France
+Skin Cleanser, Cetaphil, 8, 280.0, Switzerland
+Sunscreen, Aqualogica, 47, 700.0, India
+Toner, alpha bit, 101, 1000.0, germany
+Skin Cleanser, Cetaphil, 87, 280.0, Switzerland
+lieboy, haja, 50, 230.0, nepal
+veslin, hhj, 50, 310.0, pakistan
+serum, hkd, 30, 320, nepal

@@ -1,0 +1,16 @@
+****************** Wellcome WeCare Beauty Shop **********************
+
+Customer Name:ADMIN (Restock)                    Date: 10-05-2025 22:58:32  
+
+=====================================================================
+| Product              | Brand           | Qty+Free   | Price      |
+=====================================================================
+| jk                   | nkj             | 2          | 40.00      | 
+---------------------------------------------------------------------
+                               Total Amount Payable: Rs.40.00
+                               Your vat amount: Rs.5.20
+---------------------------------------------------------------------
+
+         Thank you for shopping with us!
+
+NOTE: If you buy every 3 product then you got 1 free
